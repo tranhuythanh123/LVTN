@@ -1,0 +1,51 @@
+## .NET Core / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+
+## Visual Studio
+.vs/
+*.sln.docstates
+*.userosscache
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+## Sensitive files - QUAN TRỌNG!
+appsettings.json
+appsettings.Development.json
+*.pubxml
+*.publishproj
+
+## Database
+*.mdf
+*.ldf
+
+## Logs
+*.log
+logs/
+
+## Node modules (nếu có)
+node_modules/
+
+## OS files
+.DS_Store
+Thumbs.db
